@@ -1,0 +1,28 @@
+# Terraform: plugins, state, plans and local values
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+crash.log
+crash.*.log
+
+# Secrets and keys
+.env
+.env.*
+*.pem
+*.key
+
+# Editors and operating system
+.idea/
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db

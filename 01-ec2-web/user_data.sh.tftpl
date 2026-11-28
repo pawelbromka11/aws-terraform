@@ -1,0 +1,6 @@
+#!/bin/bash
+set -euxo pipefail
+
+dnf install -y nginx
+echo '${index_html_base64}' | base64 -d > /usr/share/nginx/html/index.html
+systemctl enable --now nginx

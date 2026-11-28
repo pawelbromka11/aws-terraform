@@ -1,0 +1,4 @@
+# Files consumed on Linux use LF line endings
+*.tf     text eol=lf
+*.sh     text eol=lf
+*.tftpl  text eol=lf
